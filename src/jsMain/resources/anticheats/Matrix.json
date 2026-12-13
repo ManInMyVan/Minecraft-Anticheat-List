@@ -1,10 +1,10 @@
 {
   "platform": "Bukkit",
   "status": "Active",
-  "versions": "1.8.8, 1.12.2 - 1.21",
+  "versions": "Matrix7(Legacy) 1.8.8 - 26.3 / Matrix8(Modern) 1.21.2+",
   "spigot": null,
   "github": null,
-  "price": "$22.00, $129.00, $15.00/mo $1300.00, $4000.00 (?)",
+  "price": "$22.00, $15.00/mo",
   "links": [
     {
       "name": "BuiltByBit",
@@ -15,7 +15,7 @@
       "url": "https://matrix.rip"
     },
     {
-      "name": null,
+      "name": "SpigotMC",
       "url": "https://spigotmc.org/resources/64635"
     }
   ]
