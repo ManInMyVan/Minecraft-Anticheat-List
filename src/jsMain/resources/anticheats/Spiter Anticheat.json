@@ -4,7 +4,7 @@
   "versions": "1.8 - 1.20.2",
   "spigot": null,
   "github": null,
-  "price": "€69.99 (EUR)",
+  "price": "€129.99/EV, €179.99/EV / AI €8.99/Mo, €16.99/3Mo (EUR)",
   "links": [
     {
       "name": "Discord",
@@ -17,6 +17,10 @@
     {
       "name": "GitHub",
       "url": "https://github.com/RegotlyLong/SpiterAnticheat"
+    },
+    {
+      "name": "Dedicated Site",
+      "url": "https://spiter.gitbook.io/spiter"
     }
   ]
 }
