@@ -1,0 +1,18 @@
+{
+  "platform": "Bukkit",
+  "status": "Active",
+  "versions": "1.8.8 - latest (in testing)",
+  "spigot": null,
+  "github": null,
+  "price": "Free pilot, paid plans after launch",
+  "links": [
+    {
+      "name": "Dedicated Site",
+      "url": "https://getzero.ac"
+    },
+    {
+      "name": "Discord",
+      "url": "https://getzero.ac/discord"
+    }
+  ]
+}
